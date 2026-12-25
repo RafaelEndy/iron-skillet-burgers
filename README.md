@@ -1,20 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Iron Skillet Burgers
 
-# Run and deploy your AI Studio app
+Interactive landing page for a Texas-style smash burger restaurant built with **React**, **Vite**, and **TypeScript**.
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/569d95a6-2709-4f9e-905e-4c01b0f75139
+## Features
+- **Bilingual Menu (EN/ES):** Instant language toggle across the entire site.
+- **Dynamic Drink & Combo Selector:** Brand and container switching for cold beers and sodas, plus meal combo drink size upgrades (22oz / 32oz) and extra toppings.
+- **Interactive Cart Drawer:** Add/remove items, adjust quantities, add special instructions, enter an optional table number (Dine-In QR), and view live **Subtotal**, **Estimated Tax (8.25% Austin, TX)**, and **Total**.
+- **Recent Orders History:** Client-side order persistence using `localStorage` with one-click reorder.
+- **Social Proof & Location:** Customer reviews section, hours, Austin address, and partner delivery actions (DoorDash / Uber Eats).
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install --legacy-peer-deps
+npm run dev
